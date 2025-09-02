@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دهانات و ترميمات سيراميك</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Tahoma", Arial, sans-serif;
+      background: #f7f9fc;
+      color: #333;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('paint.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: #ffb703;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    header p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+    nav {
+      background: #023e8a;
+      padding: 14px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 14px;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: bold;
+      transition: color 0.3s, border-bottom 0.3s;
+    }
+    nav a:hover {
+      color: #ffb703;
+      border-bottom: 2px solid #ffb703;
+      padding-bottom: 2px;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    section:nth-child(even) {
+      background: #f1f5f9;
+    }
+    h2 {
+      font-size: 28px;
+      color: #023e8a;
+      margin-bottom: 25px;
+      position: relative;
+      display: inline-block;
+    }
+    h2::after {
+      content: "";
+      width: 50px;
+      height: 3px;
+      background: #ffb703;
+      display: block;
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      font-size: 18px;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+    /* ✅ تنسيق الصور */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 220px; /* ارتفاع ثابت */
+      object-fit: cover; /* يقص الصور لتتناسب مع الشبكة */
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      transition: transform 0.4s, box-shadow 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+    footer {
+      background: #023e8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #ffb703;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .btn:hover {
+      background: #e68900;
+      transform: translateY(-3px);
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 28px;
+      }
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+      .gallery img {
+        height: 180px; /* تصغير الصور في الموبايل */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>صباغ حفر الباطن للدهانات و الترميمات</h1>
+    <p>خبرة في دهانات الحوائط و الترميمات و تركيب السيراميك</p>
+    <a href="#contact" class="btn">تواصل معنا</a>
+  </header>
+
+  <nav>
+    <a href="#services">الخدمات</a>
+    <a href="#gallery">الأعمال</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+
+  <section id="services">
+    <h2>خدماتنا</h2>
+    <div class="services">
+      <div class="card">🎨 دهانات حوائط داخلية و خارجية</div>
+      <div class="card">🖌️ دهانات ديكورية و ورق حائط</div>
+      <div class="card">🛠️ ترميم و إصلاح السيراميك</div>
+      <div class="card">🧱 تركيب سيراميك جديد</div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>معرض الأعمال</h2>
+    <div class="gallery">
+   <img src="images/img1.jpg" alt="عمل 1">
+  <img src="images/img2.jpg" alt="عمل 2">
+  <img src="images/img3.jpg" alt="عمل 3">
+  <img src="images/img4.jpg" alt="عمل 4">
+  <img src="images/img5.jpg" alt="عمل 5">
+  <img src="images/img6.jpg" alt="عمل 6">
+  <img src="images/img7.jpg" alt="عمل 7">
+  <img src="images/img8.jpg" alt="عمل 8">
+  <img src="images/img9.jpg" alt="عمل 9">
+  <img src="images/img10.jpg" alt="عمل 10">
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>من نحن</h2>
+    <p>نحن فريق متخصص في أعمال الدهانات وترميم السيراميك بخبرة أكثر من 10 سنوات. نتميز بالدقة، الجودة العالية، والأسعار المناسبة.</p>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معنا</h2>
+    <p>📞 الهاتف: 0562084497</p>
+    <p>💬 واتساب: <a href="https://wa.me/0562084497" target="_blank">اضغط هنا للتواصل</a></p>
+    <p>📧 البريد: syfabwslamh@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة _ صباغ حفر الباطن </p>
+  </footer>
+
+</body>
+</html>
